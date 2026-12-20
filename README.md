@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi 👋, I'm Surya
 
-<!--
-**surya-java/surya-java** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Full Stack Developer | CSE Graduate
 
-Here are some ideas to get you started:
+I'm passionate about software development and currently building my skills in Java Full Stack Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technical Skills
+- Java
+- Core Java
+- SQL & MySQL
+- Spring Boot
+- REST APIs
+- HTML & CSS
+- Git & GitHub
+
+### 💻 Projects
+- Banking Management System
+
+### 🎯 Career Goal
+To become a skilled Java Full Stack Developer and contribute to real-world software projects.
+
+### 📚 Currently Learning
+- Advanced Java
+- Spring Boot
+- React
+- Data Structures and Algorithms
+
+### 📫 Connect with me
+- GitHub: @surya-java
+-
